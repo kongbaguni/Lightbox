@@ -42,6 +42,11 @@ struct LightboxFullscreenView: View {
                                 .font(.caption2)
                                 .foregroundColor(.white)
                                 .transition(.opacity)
+                                .padding()
+                                .background {
+                                    RoundedRectangle(cornerRadius: 10)
+                                        .fill(.black.opacity(0.75))
+                                }
                         }
                     }
                     .padding()
